@@ -1,1 +1,5 @@
-Welcome to the notification wiki!
+环境需求：
+php >= 7.0
+mysql >= 5.7
+redis-cli >= 3.2.5
+supervisord >= 3.0
