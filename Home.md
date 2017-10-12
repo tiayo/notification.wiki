@@ -1,1 +1,1 @@
-Welcome to the notification wiki!
+随享V5.0是一套集内容管理、任务管理、支付系统在内的全站系统，力求代码简洁、高效。
